@@ -3,18 +3,18 @@
 
 
 
-# [Backend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Backend-Routes)
+# [Backend Routes](https://github.com/zyingzhuo/offergram/wiki/Backend-Routes)
 
 
 # [Database Schema](https://github.com/zyingzhuo/offergram/wiki/Database-Schema)
 
 
-# [Frontend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Frontend-Routes)
+# [Frontend Routes](https://github.com/zyingzhuo/offergram/wiki/Frontend-Routes)
 
 
 
 # [MVP List](https://github.com/zyingzhuo/offergram/wiki/MVP-List)
 
 
-# [User Stories](https://github.com/nevinchow/SpotifyProject/wiki/User-Stories)
+# [User Stories](https://github.com/zyingzhuo/offergram/wiki/User-Stories)
 
