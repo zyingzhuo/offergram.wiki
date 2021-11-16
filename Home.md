@@ -13,7 +13,7 @@
 
 
 
-# [MVP List](https://github.com/nevinchow/SpotifyProject/wiki/MVP-List)
+# [MVP List](https://github.com/zyingzhuo/offergram/wiki/MVP-List)
 
 
 # [User Stories](https://github.com/nevinchow/SpotifyProject/wiki/User-Stories)
