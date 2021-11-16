@@ -6,7 +6,7 @@
 # [Backend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Backend-Routes)
 
 
-# [Database Schema](https://github.com/nevinchow/SpotifyProject/wiki/Database-Schema)
+# [Database Schema](https://github.com/zyingzhuo/offergram/wiki/Database-Schema)
 
 
 # [Frontend Routes](https://github.com/nevinchow/SpotifyProject/wiki/Frontend-Routes)
